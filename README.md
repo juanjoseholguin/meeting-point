@@ -1,6 +1,6 @@
 # Meeting Point
 
-A first-person learning game about five emergencies: earthquake, flood, landslide, volcano and tsunami. You walk through the place, the danger starts, and when it is time to decide, time stops. Rain hangs in the air while you choose. A wrong answer is explained and rewound; nobody gets hurt.
+A first-person learning game about five emergencies: earthquake, flood, landslide, volcano and tsunami. You walk through the place, the danger starts, and when it is time to decide, time stops. Rain hangs in the air while you choose. You can die, from a dangerous answer or from staying where the danger is. The game never shows blood: it tells you why it happened and lets you try again from that point.
 
 **Play it:** https://meeting-point-game.vercel.app
 
@@ -10,7 +10,7 @@ A first-person learning game about five emergencies: earthquake, flood, landslid
 
 ## What is inside
 
-- **Six places in real-time 3D**, with PBR textures, wet reflections, rain, falling ash, a moving slope and a sea that pulls back.
+- **Six places in real-time 3D**, with PBR textures, wet reflections, rain, falling ash, a slope that comes down with rocks that fall, roll and block the road, and a sea that pulls back.
 - **Fifteen decisions**, three per emergency (before, during, after). Each right answer links to the official guide it comes from.
 - **Go down or stay up?** What changes if you are on a high floor or a low one, for earthquake, flood and tsunami.
 - **Study cards**: the same fifteen decisions without 3D, for a class or a slow phone.
