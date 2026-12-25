@@ -1,0 +1,9 @@
+node_modules
+dist
+assets-src
+avances
+lab-*.jpg
+.vercel
+
+.vercel
+.env*
