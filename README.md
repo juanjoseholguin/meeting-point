@@ -4,6 +4,8 @@ A first-person learning game about five emergencies: earthquake, flood, landslid
 
 **Play it:** https://meeting-point-game.vercel.app
 
+**Case study and trailer:** https://www.behance.net/gallery/260448797/Meeting-Point
+
 ![A wet street at night in the flood level](public/p/flood.webp)
 
 ## What is inside
