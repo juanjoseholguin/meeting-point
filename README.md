@@ -35,4 +35,4 @@ This is a learning game, not official training. In an emergency, follow your loc
 
 ## Credits
 
-Design and development: [Juan José Holguín](https://holguin.vercel.app). Textures, models and skies: [Poly Haven](https://polyhaven.com) (CC0).
+Design and development: [Juan José Holguín](https://holguin.vercel.app). Made with the help of AI tools. Textures, models and skies: [Poly Haven](https://polyhaven.com) (CC0).
